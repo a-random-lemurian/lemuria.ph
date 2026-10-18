@@ -37,6 +37,11 @@ outputs:
 
 taxonomies:
   archive: archives
+  tag: tags
+
+preserveTaxonomyNames: true
+capitalizeListTitles: false
+titleCaseStyle: "none"
 
 params:
   gitRepoUrl: https://github.com/a-random-lemurian/lemuria.ph

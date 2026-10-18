@@ -18,5 +18,7 @@
 <div class="post-content">
     {{ .Content }}
 </div>
-{{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
+<div class="terms-box">
+    {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
+</div>
 {{ end }}
