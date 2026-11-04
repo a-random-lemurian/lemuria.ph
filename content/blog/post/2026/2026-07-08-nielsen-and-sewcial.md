@@ -5,6 +5,8 @@ draft: false
 author: Lemuria
 slug: "nielsen-and-sewcial"
 archives: ["2026"]
+tags:
+    - lct01
 ---
 
 Welcome to this semi-"news article", a writeup by Lemuria of certain events he finds interesting in the sewing community, especially when they become relevant to his [clothing taxonomy research](https://lct01.lemuria.ph).

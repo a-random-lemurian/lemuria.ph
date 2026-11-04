@@ -5,6 +5,8 @@ draft: false
 author: Lemuria
 slug: "embracing-the-orange-cloud"
 archives: ["2026"]
+tags:
+    - "website"
 ---
 
 As of this 2026-10-18, lemuria.ph has been engulfed by an orange cloud emanating from an unknown datacenter. We're not sure where, but the site author seems to be fully on-board with its arrival.

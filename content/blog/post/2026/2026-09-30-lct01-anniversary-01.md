@@ -4,6 +4,8 @@ date: "2026-10-02"
 title: The First Lemurian Clothing Taxonomy's first anniversary
 slug: lct01-anniversary-01
 archives: ["2026"]
+tags:
+    - lct01
 ---
 
 The [First Lemurian Clothing Taxonomy](https://lct01.lemuria.ph), or the LCT-01 for short, celebrates its first anniversary this 2026-09-30.
