@@ -29,3 +29,5 @@ Lemuria came up with the idea of Fangvin in January 2023. He would soon open [*E
 - **Is Elizabeth her middle name?** It depends. If you go strictly by what's in the game files, her middle name is unknown. If you include what the people who have authored content about her that did get merged have said, then yes, it is Elizabeth.
 - **Why did you write this page?** Anna said to stop breaking the fourth wall, but her author on the other side said "So Google would index her.".
 - **Why is her last name *Fangvin*?** It's a long story. One of the elements involved was the usage of ROT-13.
+- **How am I supposed to pronounce her name?** However you please! Please forgive her author's heavily Americanized accent, which in IPA goes [ɛənə feəŋ.ˈvɪn].
+
