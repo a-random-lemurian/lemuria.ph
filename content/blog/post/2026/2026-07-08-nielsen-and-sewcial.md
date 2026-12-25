@@ -38,3 +38,7 @@ People have tried to reach out to Nielsen for comment, but they got no reply, so
 **Update 2026-07-24**: Sewcial is now known as Sewciable. Name change reasons unknown, but our gut feelings tell us trademark lawyers were involved.
 
 **Update 2026-08-30**: Nielsen took down the original Instagram post about her leaving the site. Thankfully, [r/craftsnark](https://www.reddit.com/r/craftsnark/comments/1upv16n/megans_quitting_ig_and_wants_everyone_to_know_why/) has a copy, so Nielsen's attempt to tamper with the historical record was thwarted. For historical reference, the original Instagram URL was <https://www.instagram.com/p/Daezv3Qj_Pg> (it appears in this site's Git history, anyway).
+
+**Update 2026-12-26**: Now the three-post series has navigation tags.
+
+&rightarrow; Next: "[Nielsen's Sewciable and Doug Todd's Craftsky: how are they doing?](/blog/2026/nielsen-and-zambrella/)

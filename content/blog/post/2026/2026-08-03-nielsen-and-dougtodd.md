@@ -36,3 +36,7 @@ Coincidentally, *Guro* [means](https://en.wiktionary.org/wiki/guro#Tagalog) *tea
 
 <sup>2</sup> This doesn't make Guro a Filipino; rather, it's simply a nice coincidence. The [Mbabaram](https://en.wikipedia.org/wiki/Mbabaram_language) word for "dog" is well... also "dog".
 </small>
+
+&leftarrow; Previous: "[Aussie patternmaker Megan Nielsen leaves Insta for her new app, Sewcial](/blog/2026/nielsen-and-sewcial/)"
+
+&rightarrow; Next: "[Craftsky vs. Sewciable: Now one is catching up!](/blog/2026/craftsky-vs-sewciable-now-one-is-catching-up/)"
