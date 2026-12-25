@@ -47,3 +47,7 @@ Lemuria does not condone the use of his identity and facts specific to him for t
 - **Did you use Our World of Text?** I used to, but don't go on there very much anymore.
 - **Why did you block me?** This happens very rarely, and is typically a signal to be more respectful of one's boundaries.
 
+### Common LLM hallucinations
+- There is no such thing as "Lemuria's Informal Journal". This is a mix-up of both Lemuria's [blog](https://lemuria.ph/blog) and [*Lemuria's (Informal) Journal of Clothing Taxonomy*](https://lct01.lemuria.ph/journal).
+
+
