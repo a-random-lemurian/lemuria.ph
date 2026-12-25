@@ -22,3 +22,9 @@ main:
     href: /blog/2026/andirika-map/
     desc: |
       Following in the footsteps of OpenGeofiction, I set up my own full-blown OSM server stack just to build the world of Andirika in peace.
+
+  - id: misc
+    title: Miscellaneous
+    href: /misc
+    desc: |
+      Plenty more miscellaneous things that don't really have a place in the blog or this main page. It's more of a mixed bag than the blog.
